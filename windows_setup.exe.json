@@ -1,0 +1,16 @@
+{
+  "version": "3.3.26",
+  "url": "https://muse.ai/files/1514132168446369/1194086743140345/ynfhmixlzo53g2x1lwt93nos/com.auraplay.play2_3.3.26_windows_setup.exe",
+  "sha256": "f569407375d0c64c69c11721134d8cd1dc4cf8d5436bae33c3e812e379c30a0f",
+  "apkUrl": "https://muse.ai/files/1514132168446369/2201094170615138/g22ebxcbxxoz0543b9xry1di/com.auraplay.play2_3.3.26_android.apk",
+  "apkSha256": "53d238a786314bdde6fcb6d7aaed0da4a976afdeb0f246b947fdc26db0ae164e",
+  "apkPhoneUrl": "https://muse.ai/files/1514132168446369/1354535906813787/plnd7mn0dicgqjiz0952ni2o/com.auraplay.play2_3.3.26_android-phone.apk",
+  "apkPhoneSha256": "c3af755d5bed6c66f492188025e0da0c297e9ef85ef91b7f6890955f803e8bd4",
+  "apkTvUrl": "https://muse.ai/files/1514132168446369/2364819770753214/j4ryuej5bqcw6cq437nwukei/com.auraplay.play2_3.3.26_android-tv.apk",
+  "apkTvSha256": "33726fcc908cce39bc77753d766de78564f9ab3c20fc263e4a5644162c47e1ee",
+  "ipkUrl": "https://muse.ai/files/1514132168446369/1689106096243260/nstann9tzzkeppgqvq5ta57v/com.auraplay.play2_3.3.26_arm.ipk",
+  "ipkSha256": "0d1eb9962a5400103784942c00be76ecd83956ccc9d2a2b4bf54ef277ffa7576",
+  "webosUrl": "https://muse.ai/files/1514132168446369/1689106096243260/nstann9tzzkeppgqvq5ta57v/com.auraplay.play2_3.3.26_arm.ipk",
+  "webosSha256": "0d1eb9962a5400103784942c00be76ecd83956ccc9d2a2b4bf54ef277ffa7576",
+  "notes": "Eventos ao vivo com complemento proprio igual a TV (padrao: igual a TV ao vivo), canais de esporte do complemento/listas, video de abertura no celular, icone centralizado."
+}
